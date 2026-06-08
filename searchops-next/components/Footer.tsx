@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function Footer(){return <footer><div className="container"><div className="grid2"><div><b>SearchOps Global</b><p>Real SEO, AI search visibility and revenue growth systems for contractors and home service companies.</p></div><div className="subnav"><Link className="tag" href="/pricing">Pricing</Link><Link className="tag" href="/about">About</Link><Link className="tag" href="/contact">Contact</Link><Link className="tag" href="/free-audit">Free Audit</Link></div></div></div></footer>}
